@@ -1,2 +1,5 @@
-# dunkin-donuts-menu-guide
-Guide to the Dunkin Donuts menu — see the Dunkin Donuts Menu Guide at https://dunkinsdonutmenu.com
+# Dunkin Donuts Menu Guide
+
+[Dunkin Donuts Menu Guide](https://dunkinsdonutmenu.com)
+
+This guide covers the Dunkin Donuts menu, including donuts, coffee, breakfast items, and prices. Visit the [Dunkin Donuts Menu Guide](https://dunkinsdonutmenu.com) for the full menu.
